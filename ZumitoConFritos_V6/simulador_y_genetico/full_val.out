@@ -1,0 +1,22 @@
+simfw_v6p1 m1_m1 amp=2.0 seeds 207-207 n=1 fallas=0 reintentos=0 invalidas=0
+simfw_v6p1 m2_m1_nomove amp=2.0 seeds 207-207 n=1 fallas=0 reintentos=0 invalidas=0
+simfw_v6p1 m1 amp=1.0 seeds 2000-2059 n=60 fallas=0 reintentos=0 invalidas=0
+simfw_v6p1 m1 amp=1.5 seeds 2000-2059 n=60 fallas=0 reintentos=5 invalidas=0
+simfw_v6p1 m1 amp=2.0 seeds 2000-2059 n=60 fallas=0 reintentos=4 invalidas=0
+simfw_v6p1 m2 amp=1.0 seeds 2000-2049 n=50 fallas=0 reintentos=3 invalidas=0
+simfw_v6p1 m2 amp=2.0 seeds 2000-2049 n=50 fallas=0 reintentos=12 invalidas=0
+simfw_v6p2 m1 amp=1.5 seeds 2000-2039 n=40 fallas=0 reintentos=7 invalidas=0
+simfw_v6p2 m2 amp=1.5 seeds 2000-2039 n=40 fallas=0 reintentos=11 invalidas=0
+simfw_v6p1 m2_m1_barn1 amp=1.0 seeds 2000-2011 n=12 fallas=0 reintentos=2 invalidas=0
+simfw_v6p1 m2_m1_barn1 amp=2.0 seeds 2000-2011 n=12 fallas=0 reintentos=3 invalidas=0
+simfw_v6p1 m2_m1_barn2 amp=1.0 seeds 2000-2011 n=12 fallas=0 reintentos=4 invalidas=0
+simfw_v6p1 m2_m1_barn2 amp=2.0 seeds 2000-2011 n=12 fallas=0 reintentos=4 invalidas=0
+simfw_v6p1 m2_m1_nomove amp=1.0 seeds 2000-2011 n=12 fallas=0 reintentos=2 invalidas=0
+simfw_v6p1 m2_m1_nomove amp=2.0 seeds 2000-2011 n=12 fallas=0 reintentos=2 invalidas=0
+simfw_v6p1 m1_m2 amp=1.0 seeds 2000-2011 n=12 fallas=0 reintentos=0 invalidas=0
+simfw_v6p1 m1_m2 amp=2.0 seeds 2000-2011 n=12 fallas=0 reintentos=0 invalidas=0
+simfw_v6p1 m1_m1 amp=1.0 seeds 2000-2011 n=12 fallas=0 reintentos=0 invalidas=0
+simfw_v6p1 m1_m1 amp=2.0 seeds 2000-2011 n=12 fallas=0 reintentos=8 invalidas=0
+simfw_v6 m1 amp=0.5 seeds 2000-2019 n=20 fallas=0 reintentos=4 invalidas=0
+simfw_v6 m2 amp=0.5 seeds 2000-2019 n=20 fallas=0 reintentos=14 invalidas=0
+ALLDONE
